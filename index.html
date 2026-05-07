@@ -1,18 +1,235 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
-<head>
-    <meta charset="UTF-8">
-    <title>静爱APP - 情侣互动陪伴平台</title>
-</head>
-<body>
-    <h1>静爱APP</h1>
-    <p>一款专注于情侣互动、情感陪伴的APP，提供情侣日记、纪念日提醒、互动小游戏、情感树洞等功能。</p>
-    
-    <h2>下载方式</h2>
-    <p>安卓版：即将上线，敬请期待（开发测试版已支持微信登录功能）</p>
-    <p>iOS版：App Store搜索“静爱APP”（即将上线）</p>
-    
-    <h2>联系我们</h2>
-    <p>反馈邮箱：support@jingai.com</p>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="静爱 Jingai — 为认真相爱的两个人，让沟通有温度、让和好有路径。心桥、紧急降温、命运转盘、心意台阶、免死金牌、恋爱日记、关系晴雨表、愿望与纪念日，温柔陪伴你们的关系。" />
+    <title>静爱 Jingai — 缓和矛盾，温柔相爱</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-bg" aria-hidden="true">
+      <div class="orb orb-a parallax" data-speed="0.15"></div>
+      <div class="orb orb-b parallax" data-speed="0.08"></div>
+      <div class="orb orb-c parallax" data-speed="0.22"></div>
+      <div class="grain" aria-hidden="true"></div>
+    </div>
+
+    <header class="site-header glass" id="top">
+      <div class="header-inner">
+        <a class="logo" href="index.html#top" aria-label="静爱 首页">静爱</a>
+        <nav class="nav" aria-label="主导航">
+          <a href="#features">功能特色</a>
+          <a href="#about">关于我们</a>
+        </nav>
+        <div class="header-auth">
+          <a class="btn-ghost header-login" id="header-guest" href="login.html">登录</a>
+          <div class="header-profile" id="header-profile" hidden>
+            <div class="header-user-menu">
+              <button
+                type="button"
+                class="header-user-trigger"
+                id="header-user-trigger"
+                aria-expanded="false"
+                aria-haspopup="true"
+                aria-label="打开账户菜单"
+              >
+                <span class="header-avatar-wrap" aria-hidden="true">
+                  <span class="header-avatar-fallback" id="header-avatar-fallback">静</span>
+                  <img class="header-avatar" id="header-avatar" src="" alt="" width="32" height="32" />
+                </span>
+                <span class="header-nickname" id="header-nickname"></span>
+                <span class="header-caret" aria-hidden="true"></span>
+              </button>
+              <div class="header-dropdown" id="header-dropdown" role="menu" hidden>
+                <a class="header-dropdown-item" role="menuitem" href="profile.html">账号设置</a>
+                <a class="header-dropdown-item" role="menuitem" href="wallet.html">我的钱包</a>
+                <button type="button" class="header-dropdown-item is-danger" id="header-logout" role="menuitem">退出登录</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero" aria-label="首屏">
+        <div class="hero-layout">
+          <div class="hero-content">
+            <p class="hero-eyebrow reveal" data-reveal>为认真相爱的你们</p>
+            <div class="hero-wavy reveal" data-reveal data-delay="40" aria-hidden="true">
+              <svg viewBox="0 0 400 10" class="hero-wavy-svg" preserveAspectRatio="none" focusable="false">
+                <path
+                  class="hero-wavy-path"
+                  d="M0,6 C40,0 60,10 100,5 S180,0 200,5 S280,9 320,3 S360,0 400,4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h1 class="hero-title">
+              <span class="reveal hero-title-line" data-reveal data-delay="80">
+                <span class="tone-primary">让爱更静，</span><span class="tone-peach">让心更近</span>
+              </span>
+            </h1>
+            <p class="hero-sub reveal" data-reveal data-delay="200">
+              静爱是面向「两人关系」的温柔工具：记录与陪伴、降温与仪式，帮你们在争执时仍有路可走。不替代专业咨询。
+            </p>
+            <div class="hero-actions reveal" data-reveal data-delay="280">
+              <a class="btn-primary" href="login.html">立即开始</a>
+              <a class="btn-line btn-ghost-peach" href="#features">了解更多</a>
+            </div>
+          </div>
+          <div class="hero-deco" aria-hidden="true">
+            <div class="hero-hearts">
+              <svg class="heart-outline heart-1" viewBox="0 0 120 100" focusable="false">
+                <path
+                  d="M60 88 C 20 55 0 40 0 25 C0 8 20 0 40 8 C 52 0 60 4 60 4 C 60 4 68 0 80 8 C 100 0 120 8 120 25 C 120 40 100 55 60 88Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.2"
+                />
+              </svg>
+              <svg class="heart-outline heart-2" viewBox="0 0 120 100" focusable="false">
+                <path
+                  d="M60 88 C 20 55 0 40 0 25 C0 8 20 0 40 8 C 52 0 60 4 60 4 C 60 4 68 0 80 8 C 100 0 120 8 120 25 C 120 40 100 55 60 88Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1"
+                />
+              </svg>
+              <svg class="heart-outline heart-3" viewBox="0 0 120 100" focusable="false">
+                <path
+                  d="M60 88 C 20 55 0 40 0 25 C0 8 20 0 40 8 C 52 0 60 4 60 4 C 60 4 68 0 80 8 C 100 0 120 8 120 25 C 120 40 100 55 60 88Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="0.9"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="scroll-hint" aria-hidden="true">
+          <span class="scroll-line"></span>
+        </div>
+      </section>
+
+      <section class="section philosophy" id="philosophy">
+        <div class="section-inner">
+          <div class="line-decor reveal" data-reveal></div>
+          <h2 class="section-title reveal" data-reveal>慢慢说话，<br class="m-hide" />慢慢和好</h2>
+          <p class="section-lead reveal" data-reveal>
+            矛盾里最难的不是讲理，是还能伸手。静爱把「紧急与日常」都放进同一条心桥里：降温、转盘、小台阶、免死金牌、日记与愿望……你们不必一次谈完，但每一次尝试，都会留下被温柔接住的痕迹。
+          </p>
+        </div>
+      </section>
+
+      <section class="section features" id="features">
+        <div class="section-inner wide">
+          <h2 class="section-title center reveal" data-reveal>功能，都围着「关系」转</h2>
+          <p class="section-sub center reveal" data-reveal>对应 App 内真实能力，无夸大承诺。</p>
+          <div class="feature-grid">
+            <article class="feature-card glass-card reveal" data-reveal>
+              <div class="fc-icon" aria-hidden="true">〰</div>
+              <h3>心桥</h3>
+              <p>即时消息、表情与位置，争执时的冷静期，也能在一条对话里被温柔接住。</p>
+            </article>
+            <article class="feature-card glass-card reveal" data-reveal>
+              <div class="fc-icon" aria-hidden="true">❄</div>
+              <h3>紧急降温</h3>
+              <p>情绪急救入口，在快要失控时，给彼此多一分钟呼吸。</p>
+            </article>
+            <article class="feature-card glass-card reveal" data-reveal>
+              <div class="fc-icon" aria-hidden="true">◉</div>
+              <h3>命运转盘</h3>
+              <p>用一点仪式感，把「谁先说对不起」变得不那么尖锐。</p>
+            </article>
+            <article class="feature-card glass-card reveal" data-reveal>
+              <div class="fc-icon" aria-hidden="true">⌂</div>
+              <h3>心意台阶</h3>
+              <p>礼物与心意在对话里被看见，和好不必只靠一句话。</p>
+            </article>
+            <article class="feature-card glass-card reveal" data-reveal>
+              <div class="fc-icon" aria-hidden="true">◇</div>
+              <h3>免死金牌</h3>
+              <p>有限度的「被原谅权」，在规则里为脆弱留一席之地。</p>
+            </article>
+            <article class="feature-card glass-card reveal" data-reveal>
+              <div class="fc-icon" aria-hidden="true">◎</div>
+              <h3>时光 · 恋爱日记</h3>
+              <p>天气、心情、图集、回收站，把日常写进你们自己的时间轴。</p>
+            </article>
+            <article class="feature-card glass-card reveal" data-reveal>
+              <div class="fc-icon" aria-hidden="true">☼</div>
+              <h3>关系晴雨表</h3>
+              <p>记录与回溯双方关系天气，看见彼此情绪的阴晴天。</p>
+            </article>
+            <article class="feature-card glass-card reveal" data-reveal>
+              <div class="fc-icon" aria-hidden="true">✦</div>
+              <h3>愿望与纪念日</h3>
+              <p>把「想要」和「一起走过」都放进清单里，少错过，多一起期待。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-inner">
+          <h2 class="section-title reveal" data-reveal>关于我们</h2>
+          <p class="section-lead reveal" data-reveal>
+            静爱专注「关系」而非社交：为认真相爱的两人提供沟通、仪式与记录工具。团队相信矛盾不可避免，而温柔与选择可以让关系有韧性。官网与
+            App 使用同一套低饱和视觉与产品原则。
+          </p>
+        </div>
+      </section>
+
+      <section class="section atmosphere" id="atmosphere">
+        <div class="section-inner">
+          <div class="atmo-panel glass-card reveal" data-reveal>
+            <div class="atmo-text">
+              <h2>情绪价值，<span class="thin">是克制而笃定的光</span></h2>
+              <p>
+                静爱不提供一夜扭转关系的魔法。我们相信：好关系来自一次次愿意靠近的选择——在心桥发一条软一点的消息、在转盘上笑一下、在日记里多写一句「今天其实谢谢你」。<br /><br />
+                官网与 App 风格一致：低饱和、多留白、少干扰，让你们的关系才是主角。
+              </p>
+            </div>
+            <div class="atmo-deco" aria-hidden="true">
+              <div class="ring ring-1"></div>
+              <div class="ring ring-2"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section download" id="download">
+        <div class="section-inner center">
+          <h2 class="section-title reveal" data-reveal>即将与你相遇</h2>
+          <p class="section-lead center narrow reveal" data-reveal>
+            应用下载与正式域名、服务器上线后，将在此更新。若你希望内测或合作，可预留此页为唯一入口。
+          </p>
+          <div class="store-row reveal" data-reveal>
+            <button type="button" class="btn-primary disabled" disabled title="App Store 上线后开放">App Store</button>
+            <button type="button" class="btn-primary disabled" disabled title="随后支持">Google Play / 各安卓商店</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-brand">静爱 <span class="en">Jingai</span></p>
+        <p class="footer-note">缓和中相爱 · 不替代专业咨询</p>
+        <p class="footer-copy">© <span id="y"></span> 静爱. 本页为品牌展示，以实际产品为准。</p>
+      </div>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/site-header.js" defer></script>
+    <script src="main.js" defer></script>
+  </body>
 </html>
